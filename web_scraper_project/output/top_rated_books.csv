@@ -1,0 +1,6 @@
+id,title,price,price_float,availability,in_stock,rating,genre,url
+5,Sapiens: A Brief History of Humankind,£54.23,54.23,In stock,True,5,History,/catalogue/sapiens/
+6,The Power of Now,£37.59,37.59,In stock,True,5,Self Help,/catalogue/the-power-of-now/
+7,Meditations,£25.89,25.89,In stock,True,5,Philosophy,/catalogue/meditations/
+9,Atomic Habits,£14.99,14.99,In stock,True,5,Self Help,/catalogue/atomic-habits/
+10,1984,£9.99,9.99,In stock,True,5,Dystopian Fiction,/catalogue/1984/

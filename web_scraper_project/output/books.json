@@ -1,0 +1,116 @@
+{
+  "scraped_at": "2026-06-11T09:00:51.992340",
+  "total_books": 10,
+  "books": [
+    {
+      "id": 1,
+      "title": "A Light in the Attic",
+      "price": "£51.77",
+      "price_float": 51.77,
+      "availability": "In stock",
+      "in_stock": true,
+      "rating": 3,
+      "genre": "Poetry",
+      "url": "/catalogue/a-light-in-the-attic/"
+    },
+    {
+      "id": 2,
+      "title": "Tipping the Velvet",
+      "price": "£53.74",
+      "price_float": 53.74,
+      "availability": "In stock",
+      "in_stock": true,
+      "rating": 1,
+      "genre": "Historical Fiction",
+      "url": "/catalogue/tipping-the-velvet/"
+    },
+    {
+      "id": 3,
+      "title": "Soumission",
+      "price": "£50.10",
+      "price_float": 50.1,
+      "availability": "In stock",
+      "in_stock": true,
+      "rating": 1,
+      "genre": "Fiction",
+      "url": "/catalogue/soumission/"
+    },
+    {
+      "id": 4,
+      "title": "Sharp Objects",
+      "price": "£47.82",
+      "price_float": 47.82,
+      "availability": "Out of stock",
+      "in_stock": false,
+      "rating": 4,
+      "genre": "Mystery",
+      "url": "/catalogue/sharp-objects/"
+    },
+    {
+      "id": 5,
+      "title": "Sapiens: A Brief History of Humankind",
+      "price": "£54.23",
+      "price_float": 54.23,
+      "availability": "In stock",
+      "in_stock": true,
+      "rating": 5,
+      "genre": "History",
+      "url": "/catalogue/sapiens/"
+    },
+    {
+      "id": 6,
+      "title": "The Power of Now",
+      "price": "£37.59",
+      "price_float": 37.59,
+      "availability": "In stock",
+      "in_stock": true,
+      "rating": 5,
+      "genre": "Self Help",
+      "url": "/catalogue/the-power-of-now/"
+    },
+    {
+      "id": 7,
+      "title": "Meditations",
+      "price": "£25.89",
+      "price_float": 25.89,
+      "availability": "In stock",
+      "in_stock": true,
+      "rating": 5,
+      "genre": "Philosophy",
+      "url": "/catalogue/meditations/"
+    },
+    {
+      "id": 8,
+      "title": "The Great Gatsby",
+      "price": "£12.99",
+      "price_float": 12.99,
+      "availability": "Out of stock",
+      "in_stock": false,
+      "rating": 3,
+      "genre": "Classic Fiction",
+      "url": "/catalogue/the-great-gatsby/"
+    },
+    {
+      "id": 9,
+      "title": "Atomic Habits",
+      "price": "£14.99",
+      "price_float": 14.99,
+      "availability": "In stock",
+      "in_stock": true,
+      "rating": 5,
+      "genre": "Self Help",
+      "url": "/catalogue/atomic-habits/"
+    },
+    {
+      "id": 10,
+      "title": "1984",
+      "price": "£9.99",
+      "price_float": 9.99,
+      "availability": "In stock",
+      "in_stock": true,
+      "rating": 5,
+      "genre": "Dystopian Fiction",
+      "url": "/catalogue/1984/"
+    }
+  ]
+}
